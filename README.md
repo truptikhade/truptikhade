@@ -17,8 +17,6 @@ Full-Stack Developer | Java Spring Boot | Node.js/Express | React | Python
 
 **Backend**
 • Spring Boot • Fast API • Spring Security • Node.js • Express • JWT • JPA/Hibernate • REST APIs • Protocols(Websocket, Socket.io)
-
-**Python**
 • Pandas • OpenCV • ML model integration
 
 **Databases**

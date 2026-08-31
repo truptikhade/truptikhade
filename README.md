@@ -27,7 +27,7 @@ Full-Stack Developer | Java Spring Boot | Node.js/Express | React | Python
 
 ---
 
-## 💼 Experience
+## Experience
 
 **Software Engineer @ Ideactra Technology** *(July 2026)*
 - Building a LinkedIn-style networking platform end-to-end as the sole engineer, owning architecture, backend, frontend, and deployment.

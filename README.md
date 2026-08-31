@@ -13,10 +13,10 @@ Full-Stack Developer | Java Spring Boot | Node.js/Express | React | Python
 • Java • JavaScript (ES6+) • Python • C++
 
 **Frontend**
-• React • Redux • HTML5 • CSS3 • Chrome DevTools
+• React • Next.js • Redux • HTML5 • CSS3 • Chrome DevTools
 
 **Backend**
-• Spring Boot • Spring Security • Node.js • Express • JWT • JPA/Hibernate • REST APIs • Protocols(Websocket, Socket.io)
+• Spring Boot • Fast API • Spring Security • Node.js • Express • JWT • JPA/Hibernate • REST APIs • Protocols(Websocket, Socket.io)
 
 **Python**
 • Pandas • OpenCV • ML model integration

@@ -1,6 +1,6 @@
 # Hi, I'm Trupti Khade 👋
 
-**Full-Stack Developer** | React · TypeScript · Spring Boot · Node.js · FastAPI · Azure
+**Full-Stack Developer** | React · Next.js · TypeScript · Spring Boot · Node.js · FastAPI · Azure
 
 📍 Maharashtra, India
 📧 1truptikhade@gmail.com
@@ -13,7 +13,7 @@ I build end-to-end web products, from REST APIs and backend services to React in
 
 **Languages:** JavaScript (ES6+), TypeScript, Java, Python, C++
 
-**Frontend:** React, HTML5, CSS3, React Hot Toast, Socket.IO Client, Mapbox
+**Frontend:** React, Next.js, HTML5, TailwindCss, React Hot Toast, Socket.IO Client, Leaflet
 
 **Backend:** Node.js, Express, Spring Boot, Spring Security, FastAPI, JPA/Hibernate, Prisma ORM, JWT, bcryptjs, REST APIs, Socket.IO, WebRTC, Nodemailer
 
@@ -48,18 +48,19 @@ I build end-to-end web products, from REST APIs and backend services to React in
 
 ## 🚀 Projects
 
-**SmartCity Map** · React, Node.js, Express, PostgreSQL, PostGIS, Prisma, Redis, Socket.IO, Mapbox, Google Gemini, Razorpay *(built in 6 days)*
+**SmartCity Map** · Next.js, Node.js, Express, PostgreSQL, PostGIS, Prisma, Redis, Socket.IO, Leaflet, Google Gemini, Razorpay 
 AI-powered urban transit and navigation web app with real-time bus and train tracking.
-- Built a real-time location and booking system with Socket.IO, using a Redis adapter for multi-instance scaling, and reduced location update latency to under 2 seconds.
-- Designed a geospatial database (PostGIS, 5 schemas, 11 tables) and accessed it through Prisma ORM.
-- Integrated Google Gemini for AI-based nearby recommendations and multi-modal route planning.
-- Built a booking and payment system with Razorpay, including automatic refunds, and added JWT and bcrypt authentication plus Nodemailer email notifications.
+Built a real-time location and booking system with Socket.IO, using a Redis adapter for multi-instance scaling, and reduced location update latency to under 2 seconds.
+Designed a geospatial database (PostGIS, 5 schemas, 11 tables) and accessed it through Prisma ORM.
+Integrated Google Gemini for AI-based nearby recommendations and multi-modal route planning.
+Built a booking and payment system with Razorpay, including automatic refunds, and added JWT and bcrypt authentication plus 
+Nodemailer email notifications.
 
 **Automated Cloud Infrastructure & CI/CD** · Terraform, AWS, GitHub Actions, Docker, Python
-- Designed secure AWS infrastructure with Terraform and a multi-stage GitHub Actions pipeline for automated testing and deployment.
+Designed secure AWS infrastructure with Terraform and a multi-stage GitHub Actions pipeline for automated testing and deployment.
 
 **VoIP Communication Platform** · Node.js, TypeScript, WebRTC, Socket.IO
-- Built peer-to-peer browser calling with WebRTC, a custom Socket.IO signaling server, and real-time call quality monitoring.
+Built peer-to-peer browser calling with WebRTC, a custom Socket.IO signaling server, and real-time call quality monitoring.
 
 ---
 

@@ -32,33 +32,6 @@ I build end-to-end web products, from REST APIs and backend services to React in
 
 ---
 
-## 💼 Experience
-
-**Software Engineer · Bizyl** *(Dec 2026 – Present · Remote, Dubai, UAE)*
-- Building resume parser and company parser products that turn unstructured resumes and company data into structured records.
-- Optimized the resume parser to extract and structure resume details more accurately.
-- Developing backend services in Python and Node.js with TypeScript.
-- Designing PostgreSQL schemas and queries for parsed data, using Redis for caching and fast lookups.
-- Built automated CI/CD pipelines to test and deploy services on AWS.
-- Using Claude Code in the daily development workflow to speed up delivery.
-
-**Fullstack Developer · Ideactra** *(Jul 2026 – Nov 2026 · Remote, Delhi)*
-- Built a LinkedIn-style networking platform end-to-end as the sole engineer, owning architecture, backend, frontend, and deployment.
-- Developed backend services with FastAPI and the frontend with React.js, including payment API integration for monetization.
-- Migrated the backend from Python FastAPI to Java Spring Boot to support a higher volume of concurrent users.
-- Set up and maintained CI/CD pipelines with Jenkins and GitHub, deploying to Azure App Service from commit to production.
-
-**Software Engineer · Agiliad Technology** *(Sept 2024 – Nov 2025 · Pune, India)*
-- Built and shipped 30+ REST APIs and 15+ production-grade services using Java Spring Boot, JPA, and PostgreSQL.
-- Integrated React UI components with backend APIs across 10+ screens, handling state management and end-to-end debugging.
-- Extended a live legacy Spring Boot codebase for medical device data management, adding Spring Security and JWT authentication without disrupting production.
-- Optimized PostgreSQL queries through indexing and query tuning, improving response times on high-traffic endpoints.
-- Configured Azure Pipelines CI/CD for automated builds and deployments, and used Azure Blob Storage for file management.
-- Developed Python and OpenCV scripts for medical image processing and integrated ML models into production.
-- Mentored interns and took part in Agile sprints and code reviews.
-
----
-
 ## 🚀 Projects
 
 **SmartCity Map** · Next.js, React, Redux Toolkit, Tailwind CSS, shadcn/ui, Node.js, Express, PostgreSQL, PostGIS, Prisma, Redis, Socket.IO, Leaflet, Google Gemini, Razorpay

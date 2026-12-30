@@ -6,8 +6,6 @@
 <br>
 📧 1truptikhade@gmail.com
 
-I build end-to-end web products, from REST APIs and backend services to React interfaces and CI/CD pipelines. Currently a Software Engineer at Bizyl, building resume and company parsers with Python, Node.js, TypeScript, PostgreSQL, Redis, and AWS.
-
 ---
 
 ## 🛠️ Tech Stack
